@@ -1,4 +1,7 @@
-# my-first-repo
-This is my first repository in git 
-<br>
-Author - Priyanka Dalai
+# My First Repo
+
+My starting sandbox for learning Git, GitHub workflows, and version control fundamentals.
+
+## Focus
+- Practicing local-to-remote workflows (`init`, `add`, `commit`, `push`)
+- Experimenting with branches and repository structure
